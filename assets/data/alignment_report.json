@@ -1,0 +1,57 @@
+[
+  {
+    "file": "exterior_night.jpg",
+    "size": [
+      1344,
+      756
+    ],
+    "shift_px": 0.0,
+    "edge_correlation": 0.7729,
+    "mean_luma_day": 105.5,
+    "mean_luma_night": 26.1
+  },
+  {
+    "file": "arrival_night.jpg",
+    "size": [
+      1344,
+      756
+    ],
+    "shift_px": 0.0,
+    "edge_correlation": 0.7956,
+    "mean_luma_day": 97.5,
+    "mean_luma_night": 45.5
+  },
+  {
+    "file": "terrace_night.jpg",
+    "size": [
+      1344,
+      756
+    ],
+    "shift_px": 0.0,
+    "edge_correlation": 0.8196,
+    "mean_luma_day": 115.7,
+    "mean_luma_night": 22.2
+  },
+  {
+    "file": "cutaway_45_night.jpg",
+    "size": [
+      1280,
+      720
+    ],
+    "shift_px": 0.0,
+    "edge_correlation": 0.8916,
+    "mean_luma_day": 66.5,
+    "mean_luma_night": 20.6
+  },
+  {
+    "file": "floorplan_90_night.jpg",
+    "size": [
+      1280,
+      720
+    ],
+    "shift_px": 0.0,
+    "edge_correlation": 0.8688,
+    "mean_luma_day": 92.4,
+    "mean_luma_night": 43.7
+  }
+]

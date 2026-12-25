@@ -1,0 +1,438 @@
+{
+  "meta": {
+    "project": "Farzan Residence \u2014 Shopian, Kashmir",
+    "aspect": "16:9",
+    "resolution": [
+      1280,
+      720
+    ],
+    "blender_version": "4.0.2",
+    "roof_node": "Roof_Assembly"
+  },
+  "views": {
+    "exterior": {
+      "arrival": {
+        "id": "arrival",
+        "label": "Arrival Courtyard",
+        "floor": "Ground Floor",
+        "world": [
+          -0.2,
+          -5.8,
+          1.4
+        ],
+        "x": 48.65,
+        "y": 64.9,
+        "visible": true
+      },
+      "living": {
+        "id": "living",
+        "label": "Living & Dining Lounge",
+        "floor": "Ground Floor",
+        "world": [
+          2.4,
+          -2.4,
+          1.5
+        ],
+        "x": 59.2,
+        "y": 61.72,
+        "visible": true
+      },
+      "kitchen": {
+        "id": "kitchen",
+        "label": "Gourmet Kitchen",
+        "floor": "Ground Floor",
+        "world": [
+          -3.0,
+          1.6,
+          1.5
+        ],
+        "x": 40.5,
+        "y": 59.73,
+        "visible": true
+      },
+      "guest_gf": {
+        "id": "guest_gf",
+        "label": "Ground Guest Suite",
+        "floor": "Ground Floor",
+        "world": [
+          2.9,
+          4.1,
+          1.5
+        ],
+        "x": 58.77,
+        "y": 58.85,
+        "visible": true
+      },
+      "terrace": {
+        "id": "terrace",
+        "label": "Sky Terrace Balcony",
+        "floor": "First Floor",
+        "world": [
+          -0.8,
+          -5.2,
+          4.4
+        ],
+        "x": 46.06,
+        "y": 40.42,
+        "visible": true
+      },
+      "master": {
+        "id": "master",
+        "label": "Primary Master Suite",
+        "floor": "First Floor",
+        "world": [
+          2.4,
+          -1.6,
+          4.9
+        ],
+        "x": 58.91,
+        "y": 38.73,
+        "visible": true
+      },
+      "upper_lounge": {
+        "id": "upper_lounge",
+        "label": "Upper Family Lounge",
+        "floor": "First Floor",
+        "world": [
+          -2.2,
+          0.4,
+          4.9
+        ],
+        "x": 42.63,
+        "y": 39.76,
+        "visible": true
+      },
+      "rear_suite": {
+        "id": "rear_suite",
+        "label": "Rear Orchard Suite",
+        "floor": "First Floor",
+        "world": [
+          2.7,
+          4.1,
+          4.9
+        ],
+        "x": 58.19,
+        "y": 41.15,
+        "visible": true
+      }
+    },
+    "arrival": {
+      "arrival": {
+        "id": "arrival",
+        "label": "Arrival Courtyard",
+        "floor": "Ground Floor",
+        "world": [
+          -0.2,
+          -5.8,
+          1.4
+        ],
+        "x": 47.85,
+        "y": 66.01,
+        "visible": true
+      },
+      "living": {
+        "id": "living",
+        "label": "Living & Dining Lounge",
+        "floor": "Ground Floor",
+        "world": [
+          2.4,
+          -2.4,
+          1.5
+        ],
+        "x": 66.26,
+        "y": 60.53,
+        "visible": true
+      },
+      "kitchen": {
+        "id": "kitchen",
+        "label": "Gourmet Kitchen",
+        "floor": "Ground Floor",
+        "world": [
+          -3.0,
+          1.6,
+          1.5
+        ],
+        "x": 28.91,
+        "y": 59.21,
+        "visible": true
+      },
+      "guest_gf": {
+        "id": "guest_gf",
+        "label": "Ground Guest Suite",
+        "floor": "Ground Floor",
+        "world": [
+          2.9,
+          4.1,
+          1.5
+        ],
+        "x": 58.81,
+        "y": 58.52,
+        "visible": true
+      },
+      "terrace": {
+        "id": "terrace",
+        "label": "Sky Terrace Balcony",
+        "floor": "First Floor",
+        "world": [
+          -0.8,
+          -5.2,
+          4.4
+        ],
+        "x": 40.49,
+        "y": 3.26,
+        "visible": true
+      },
+      "master": {
+        "id": "master",
+        "label": "Primary Master Suite",
+        "floor": "First Floor",
+        "world": [
+          2.4,
+          -1.6,
+          4.9
+        ],
+        "x": 64.17,
+        "y": 17.14,
+        "visible": true
+      },
+      "upper_lounge": {
+        "id": "upper_lounge",
+        "label": "Upper Family Lounge",
+        "floor": "First Floor",
+        "world": [
+          -2.2,
+          0.4,
+          4.9
+        ],
+        "x": 32.84,
+        "y": 22.16,
+        "visible": true
+      },
+      "rear_suite": {
+        "id": "rear_suite",
+        "label": "Rear Orchard Suite",
+        "floor": "First Floor",
+        "world": [
+          2.7,
+          4.1,
+          4.9
+        ],
+        "x": 57.83,
+        "y": 30.96,
+        "visible": true
+      }
+    },
+    "cutaway_45": {
+      "arrival": {
+        "id": "arrival",
+        "label": "Arrival Courtyard",
+        "floor": "Ground Floor",
+        "world": [
+          -0.2,
+          -5.8,
+          1.4
+        ],
+        "x": 37.49,
+        "y": 67.06,
+        "visible": true
+      },
+      "living": {
+        "id": "living",
+        "label": "Living & Dining Lounge",
+        "floor": "Ground Floor",
+        "world": [
+          2.4,
+          -2.4,
+          1.5
+        ],
+        "x": 49.91,
+        "y": 64.28,
+        "visible": true
+      },
+      "kitchen": {
+        "id": "kitchen",
+        "label": "Gourmet Kitchen",
+        "floor": "Ground Floor",
+        "world": [
+          -3.0,
+          1.6,
+          1.5
+        ],
+        "x": 46.98,
+        "y": 45.45,
+        "visible": true
+      },
+      "guest_gf": {
+        "id": "guest_gf",
+        "label": "Ground Guest Suite",
+        "floor": "Ground Floor",
+        "world": [
+          2.9,
+          4.1,
+          1.5
+        ],
+        "x": 62.39,
+        "y": 51.1,
+        "visible": true
+      },
+      "terrace": {
+        "id": "terrace",
+        "label": "Sky Terrace Balcony",
+        "floor": "First Floor",
+        "world": [
+          -0.8,
+          -5.2,
+          4.4
+        ],
+        "x": 36.96,
+        "y": 51.75,
+        "visible": true
+      },
+      "master": {
+        "id": "master",
+        "label": "Primary Master Suite",
+        "floor": "First Floor",
+        "world": [
+          2.4,
+          -1.6,
+          4.9
+        ],
+        "x": 51.57,
+        "y": 48.18,
+        "visible": true
+      },
+      "upper_lounge": {
+        "id": "upper_lounge",
+        "label": "Upper Family Lounge",
+        "floor": "First Floor",
+        "world": [
+          -2.2,
+          0.4,
+          4.9
+        ],
+        "x": 46.05,
+        "y": 35.66,
+        "visible": true
+      },
+      "rear_suite": {
+        "id": "rear_suite",
+        "label": "Rear Orchard Suite",
+        "floor": "First Floor",
+        "world": [
+          2.7,
+          4.1,
+          4.9
+        ],
+        "x": 62.7,
+        "y": 37.27,
+        "visible": true
+      }
+    },
+    "floorplan_90": {
+      "arrival": {
+        "id": "arrival",
+        "label": "Arrival Courtyard",
+        "floor": "Ground Floor",
+        "world": [
+          -0.2,
+          -5.8,
+          1.4
+        ],
+        "x": 48.72,
+        "y": 96.15,
+        "visible": true
+      },
+      "living": {
+        "id": "living",
+        "label": "Living & Dining Lounge",
+        "floor": "Ground Floor",
+        "world": [
+          2.4,
+          -2.4,
+          1.5
+        ],
+        "x": 59.79,
+        "y": 70.43,
+        "visible": true
+      },
+      "kitchen": {
+        "id": "kitchen",
+        "label": "Gourmet Kitchen",
+        "floor": "Ground Floor",
+        "world": [
+          -3.0,
+          1.6,
+          1.5
+        ],
+        "x": 36.81,
+        "y": 40.17,
+        "visible": true
+      },
+      "guest_gf": {
+        "id": "guest_gf",
+        "label": "Ground Guest Suite",
+        "floor": "Ground Floor",
+        "world": [
+          2.9,
+          4.1,
+          1.5
+        ],
+        "x": 61.91,
+        "y": 21.25,
+        "visible": true
+      },
+      "terrace": {
+        "id": "terrace",
+        "label": "Sky Terrace Balcony",
+        "floor": "First Floor",
+        "world": [
+          -0.8,
+          -5.2,
+          4.4
+        ],
+        "x": 46.17,
+        "y": 91.61,
+        "visible": true
+      },
+      "master": {
+        "id": "master",
+        "label": "Primary Master Suite",
+        "floor": "First Floor",
+        "world": [
+          2.4,
+          -1.6,
+          4.9
+        ],
+        "x": 59.79,
+        "y": 64.37,
+        "visible": true
+      },
+      "upper_lounge": {
+        "id": "upper_lounge",
+        "label": "Upper Family Lounge",
+        "floor": "First Floor",
+        "world": [
+          -2.2,
+          0.4,
+          4.9
+        ],
+        "x": 40.21,
+        "y": 49.24,
+        "visible": true
+      },
+      "rear_suite": {
+        "id": "rear_suite",
+        "label": "Rear Orchard Suite",
+        "floor": "First Floor",
+        "world": [
+          2.7,
+          4.1,
+          4.9
+        ],
+        "x": 61.06,
+        "y": 21.25,
+        "visible": true
+      }
+    }
+  }
+}
